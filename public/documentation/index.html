@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="shortcut icon" href="./images/favicon.ico" type="image/x-icon">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fleetyu | Modern Logistics Admin Dashboard Template</title>
+
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Mantraksh Devs">
+  <meta name="theme-color" content="#027f80">
+
+  <meta name="description" content="Fleetyu - A complete logistics dashboard template with fleet management, order tracking, and inventory control. Built with React 19 and Tailwind CSS for fast, responsive logistics operations.">
+  <meta name="keywords" content="Fleetyu, React admin dashboard, Tailwind admin template, logistics dashboard, fleet management, order management, inventory tracking, warehouse management, delivery tracking, admin UI template, react dashboard ui, tailwind dashboard template">
+  <link rel="canonical" href="https://fleetyu.mantrakshdevs.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Fleetyu Admin">
+  <meta property="og:url" content="https://fleetyu.mantrakshdevs.com/">
+  <meta property="og:title" content="Fleetyu – Logistics React & Tailwind Admin Dashboard">
+  <meta property="og:description" content="Complete logistics dashboard with fleet management, order tracking, and inventory control. Built with React and Tailwind CSS.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fleetyu – React & Tailwind Logistics Admin Dashboard">
+  <meta name="twitter:description" content="Logistics dashboard with fleet management, order tracking & inventory control. Fully responsive React + Tailwind template.">
+
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/bootstrap.min.css" type="text/css">
+  <link rel="stylesheet" href="./css/bootstrap-icons.min.css" type="text/css">
+  <link rel="stylesheet" href="./css/app.css" type="text/css">
+  <link rel="stylesheet" href="./css/button.css" type="text/css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg  navbar-dark sticky-top top-0 shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="./index.html">
+        <img src="./images/logo-light.png" width="180" alt="">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item me-4">
+            <a class="nav-link text-decoration-none text-muted" href="#demos">Demos</a>
+          </li>
+          <li class="nav-item me-4">
+            <a class="nav-link text-decoration-none text-muted" href="#features">Features</a>
+          </li>
+          <li class="nav-item me-4">
+            <a class="nav-link text-decoration-none text-muted" href="./doc.html">Documentation</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Hero Section start -->
+  <section class="hero-section position-relative overflow-hidden">
+    <div class="container position-relative">
+      <div class="row align-items-center justify-content-center">
+        <div class="col-lg-8 text-center">
+          <div class="hero-content text-center position-relative z-2">
+            <div class="hero-badge-wrapper text-center mb-2">
+              <div class="hero-badge text-center">
+                <span class="badge-dot text-center"></span>
+                <span class="text-primary text-center fw-semibold">
+                  🚀 Welcome to Fleetyu
+                </span>
+              </div>
+            </div>
+            <h1 class="hero-title text-center mb-4">
+              Modern React.js 19
+              <span class="gradient-wrapper">
+                <span class="gradient-text">Logistics Admin Dashboard Template</span>
+                <span class="gradient-underline"></span>
+              </span>
+            </h1>
+            <p class="hero-description mb-4 mb-lg-5">A powerful logistics dashboard built with React 19, Vite, and
+              Tailwind CSS. Manage your fleet, track orders, monitor inventory, and streamline your logistics operations
+              with 50+ ready-to-use components.</p>
+            <div class="hero-cta-wrapper">
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <div class="d-flex flex-wrap align-items-center gap-3">
+                  <a href="#demos" class="btn btn-primary d-flex align-items-center gap-3 btn-lg hero-btn"><span>See
+                      Demos</span> <i class="bi bi-arrow-right"></i></a>
+                  <a href="#"
+                    class="btn btn-outline-primary d-flex align-items-center gap-3 btn-lg hero-btn"><span>Download</span>
+                    <i class="bi bi-download"></i></a>
+                </div>
+              </div>
+              <div class="hero-shape-1"></div>
+              <div class="hero-shape-2"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Hero Section end -->
+
+  <section class="section" id="demos">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <div class="position-relative">
+            <h2 class="mb-0 position-relative z-1">Explore Our Platform</h2>
+          </div>
+          <p class="text-muted mt-3">Preview our pages and access documentation</p>
+        </div>
+      </div>
+
+      <!-- Dashboard Pages -->
+      <div class="row justify-content-center">
+        <div class="col-12 text-center mb-5">
+          <div class="position-relative">
+            <h2 class="mb-0 position-relative z-1">Logistics Dashboard Demo</h2>
+            <span class="text-white title-bg-text mb-2">Demo</span>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="img-card">
+            <div class="mb-3 d-flex gap-2">
+              <i class="bi bi-circle-fill text-danger fs-12"></i>
+              <i class="bi bi-circle-fill text-warning fs-12"></i>
+              <i class="bi bi-circle-fill text-success fs-12"></i>
+            </div>
+            <a href="https://fleetyu.mantrakshdevs.com/" target="_blank" data-category="dashboards" data-index="0"
+              class="demo-img rounded">
+              <img src="./images/screenshot/img-1.jpg" alt="" class="img-fluid rounded">
+            </a>
+          </div>
+          <h3 class="mt-4 text-center fs-22 mb-4">Logistics Dashboard</h3>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-12 text-center mb-5">
+          <div class="position-relative">
+            <h2 class="mb-0 position-relative z-1">Other pages Demo</h2>
+            <span class="text-white title-bg-text mb-2">Demo</span>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="img-card">
+            <div class="mb-3 d-flex gap-2">
+              <i class="bi bi-circle-fill text-danger fs-12"></i>
+              <i class="bi bi-circle-fill text-warning fs-12"></i>
+              <i class="bi bi-circle-fill text-success fs-12"></i>
+            </div>
+            <a href="https://fleetyu.mantrakshdevs.com/logistics/orders" target="_blank" data-category="dashboards" data-index="0"
+              class="demo-img rounded">
+              <img src="./images/screenshot/img-2.jpg" alt="" class="img-fluid rounded">
+            </a>
+          </div>
+          <h3 class="mt-4 text-center fs-22 mb-4">Order Page</h3>
+        </div>
+        <div class="col-md-4">
+          <div class="img-card">
+            <div class="mb-3 d-flex gap-2">
+              <i class="bi bi-circle-fill text-danger fs-12"></i>
+              <i class="bi bi-circle-fill text-warning fs-12"></i>
+              <i class="bi bi-circle-fill text-success fs-12"></i>
+            </div>
+            <a href="https://fleetyu.mantrakshdevs.com/logistics/inventory" target="_blank" data-category="dashboards" data-index="0"
+              class="demo-img rounded">
+              <img src="./images/screenshot/img-3.jpg" alt="" class="img-fluid rounded">
+            </a>
+          </div>
+          <h4 class="mt-4 text-center fs-22 mb-4">Inventory Page</h4>
+        </div>
+        <div class="col-md-4">
+          <div class="img-card">
+            <div class="mb-3 d-flex gap-2">
+              <i class="bi bi-circle-fill text-danger fs-12"></i>
+              <i class="bi bi-circle-fill text-warning fs-12"></i>
+              <i class="bi bi-circle-fill text-success fs-12"></i>
+            </div>
+            <a href="https://fleetyu.mantrakshdevs.com/logistics/fleet" target="_blank" data-category="dashboards" data-index="0"
+              class="demo-img rounded">
+              <img src="./images/screenshot/img-4.jpg" alt="" class="img-fluid rounded">
+            </a>
+          </div>
+          <h4 class="mt-4 text-center fs-22 mb-4">Fleet Page</h4>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-12 text-center mb-5">
+          <div class="position-relative">
+            <h2 class="mb-0 position-relative z-1">Application Demo</h2>
+            <span class="text-white title-bg-text mb-2">Demo</span>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="img-card">
+            <div class="mb-3 d-flex gap-2">
+              <i class="bi bi-circle-fill text-danger fs-12"></i>
+              <i class="bi bi-circle-fill text-warning fs-12"></i>
+              <i class="bi bi-circle-fill text-success fs-12"></i>
+            </div>
+            <a href="https://fleetyu.mantrakshdevs.com/pages/chat" target="_blank" data-category="dashboards" data-index="0"
+              class="demo-img rounded">
+              <img src="./images/screenshot/img-5.jpg" alt="" class="img-fluid rounded">
+            </a>
+          </div>
+          <h3 class="mt-4 text-center fs-22 mb-4">Chat Page</h3>
+        </div>
+        <div class="col-md-4">
+          <div class="img-card">
+            <div class="mb-3 d-flex gap-2">
+              <i class="bi bi-circle-fill text-danger fs-12"></i>
+              <i class="bi bi-circle-fill text-warning fs-12"></i>
+              <i class="bi bi-circle-fill text-success fs-12"></i>
+            </div>
+            <a href="https://fleetyu.mantrakshdevs.com/pages/calender" target="_blank" data-category="dashboards" data-index="0"
+              class="demo-img rounded">
+              <img src="./images/screenshot/img-6.jpg" alt="" class="img-fluid rounded">
+            </a>
+          </div>
+          <h4 class="mt-4 text-center fs-22 mb-4">Calendar Page</h4>
+        </div>
+        <div class="col-md-4">
+          <div class="img-card">
+            <div class="mb-3 d-flex gap-2">
+              <i class="bi bi-circle-fill text-danger fs-12"></i>
+              <i class="bi bi-circle-fill text-warning fs-12"></i>
+              <i class="bi bi-circle-fill text-success fs-12"></i>
+            </div>
+            <a href="https://fleetyu.mantrakshdevs.com/email/Inbox" target="_blank" data-category="dashboards" data-index="0"
+              class="demo-img rounded">
+              <img src="./images/screenshot/img-7.jpg" alt="" class="img-fluid rounded">
+            </a>
+          </div>
+          <h4 class="mt-4 text-center fs-22 mb-4">Email Inbox Page</h4>
+        </div>
+        <div class="col-md-4">
+          <div class="img-card">
+            <div class="mb-3 d-flex gap-2">
+              <i class="bi bi-circle-fill text-danger fs-12"></i>
+              <i class="bi bi-circle-fill text-warning fs-12"></i>
+              <i class="bi bi-circle-fill text-success fs-12"></i>
+            </div>
+            <a href="https://fleetyu.mantrakshdevs.com/email/Email_Details/:id" target="_blank" data-category="dashboards" data-index="0"
+              class="demo-img rounded">
+              <img src="./images/screenshot/img-8.jpg" alt="" class="img-fluid rounded">
+            </a>
+          </div>
+          <h4 class="mt-4 text-center fs-22 mb-4">Email Details Page</h4>
+        </div>
+        <div class="col-md-4">
+          <div class="img-card">
+            <div class="mb-3 d-flex gap-2">
+              <i class="bi bi-circle-fill text-danger fs-12"></i>
+              <i class="bi bi-circle-fill text-warning fs-12"></i>
+              <i class="bi bi-circle-fill text-success fs-12"></i>
+            </div>
+            <a href="https://fleetyu.mantrakshdevs.com/page/pricing" target="_blank" data-category="dashboards" data-index="0"
+              class="demo-img rounded">
+              <img src="./images/screenshot/img-9.jpg" alt="" class="img-fluid rounded">
+            </a>
+          </div>
+          <h4 class="mt-4 text-center fs-22 mb-4">Plan & Pricing</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Features start -->
+  <section id="features" class="section bg-light position-relative overflow-hidden">
+    <div class="container position-relative z-1">
+      <div class="row">
+        <div class="col-12 text-center mb-5">
+          <div class="position-relative">
+            <div class="hero-badge">
+              <span class="badge-dot"></span>
+              <span class="text-primary fw-semibold">Features</span>
+            </div>
+            <h2 class="section-title fw-bold mb-3">Our Core Features</h2>
+            <p class="text-muted w-md-75 mx-auto">Built with modern technologies for fast, reliable performance</p>
+          </div>
+        </div>
+      </div>
+      <div class="row row-cols-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5 g-4 justify-content-center">
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/react.svg" alt="React" class="feature-icon img-fluid">
+              </div>
+              <h5 class="feature-title fw-semibold mb-0">React 19</h5>
+              <p class="text-muted small mt-2 mb-0">Stable React Version</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/tailwind.svg" alt="Tailwind CSS" class="feature-icon  img-fluid" height="60">
+              </div>
+              <h5 class="feature-title mb-0">Tailwind CSS</h5>
+              <p class="text-muted small mt-2 mb-0">Utility-First CSS</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/html.svg" alt="HTML 5" class="feature-icon  img-fluid" height="60">
+              </div>
+              <h5 class="feature-title mb-0">HTML 5</h5>
+              <p class="text-muted small mt-2 mb-0">Web Structure</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/css.svg" alt="CSS 3" class="feature-icon  img-fluid" height="60">
+              </div>
+              <h5 class="feature-title mb-0">CSS 3</h5>
+              <p class="text-muted small mt-2 mb-0">Modern Styling</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/responsive.svg" alt="Responsive" class="feature-icon  img-fluid" height="60">
+              </div>
+              <h5 class="feature-title mb-0">Responsive</h5>
+              <p class="text-muted small mt-2 mb-0">Mobile Friendly</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/google-fonts.svg" alt="Google Fonts" class="feature-icon  img-fluid"
+                  height="60">
+              </div>
+              <h5 class="feature-title mb-0">Google Fonts</h5>
+              <p class="text-muted small mt-2 mb-0">Web Typography</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/icons.svg" alt="Icons" class="feature-icon  img-fluid" height="60">
+              </div>
+              <h5 class="feature-title mb-0">Icons</h5>
+              <p class="text-muted small mt-2 mb-0">Vector Graphics</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/design.svg" alt="Modern Design" class="feature-icon  img-fluid" height="60">
+              </div>
+              <h5 class="feature-title mb-0">Modern Design</h5>
+              <p class="text-muted small mt-2 mb-0">Clean Aesthetics</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/customizable.svg" alt="Easy Customizable" class="feature-icon  img-fluid"
+                  height="60">
+              </div>
+              <h5 class="feature-title mb-0">Easy Customizable</h5>
+              <p class="text-muted small mt-2 mb-0">Flexible Components</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/clean-code.svg" alt="Clean Code" class="feature-icon  img-fluid" height="60">
+              </div>
+              <h5 class="feature-title mb-0">Clean Code</h5>
+              <p class="text-muted small mt-2 mb-0">Optimized Structure</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/documented.svg" alt="Well Documented" class="feature-icon  img-fluid"
+                  height="60">
+              </div>
+              <h5 class="feature-title mb-0">Well Documented</h5>
+              <p class="text-muted small mt-2 mb-0">Clear Guides</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 border-0 rounded-4 hover-shadow-lg transition-all">
+            <div class="card-body p-4 text-center">
+              <div class="feature-icon-wrapper mb-3 bg-white bg-opacity-10 rounded-circle p-3 mx-auto">
+                <img src="./images/logos/support.svg" alt="24/7 Support" class="feature-icon  img-fluid" height="60">
+              </div>
+              <h5 class="feature-title mb-0">24/7 Support</h5>
+              <p class="text-muted small mt-2 mb-0">Always Available</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="shape-bg"></div>
+  </section>
+
+  <!-- Core Features end -->
+
+  <section class="section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8 text-center">
+          <h1 class="mb-4">
+            Get Started with <span class="text-primary">Fleetyu</span> -
+            The Ultimate React.js Logistics Dashboard
+          </h1>
+          <a href="#" class="btn btn-lg btn-primary">Purchase Now!</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="bg-light">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center">
+          <p class="text-muted mb-0">&copy;
+            <script>document.write(new Date().getFullYear());</script>
+            <a href="https://mantrakshdevs.com" class="text-light" target="_blank" rel="noopener">Mantraksh Devs</a>.
+            <span class="fw-bold text-white">Fleetyu</span> - All Rights Reserved. Crafted with <span
+              class="text-danger">❤</span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

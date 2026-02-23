@@ -1,0 +1,278 @@
+{
+    "sidebar": [
+        {
+            "id": "dashboard",
+            "label": "Logistics",
+            "icon": "HiOfficeBuilding",
+            "link": "/dashboard/logistics",
+            "section": "Logistics"
+        },
+        {
+            "id": "Orders",
+            "label": "Orders",
+            "icon": "RiFileListFill",
+            "link": "/logistics/orders",
+            "section": "Logistics"
+        },
+        {
+            "id": "Inventory",
+            "label": "Inventory",
+            "icon": "BsLayers",
+            "link": "/logistics/inventory",
+            "section": "Logistics"
+        },
+        {
+            "id": "Fleet",
+            "label": "Fleet",
+            "icon": "TbTruckDelivery",
+            "link": "/logistics/Fleet",
+            "section": "Logistics"
+        },
+        {
+            "id": "chat",
+            "label": "Chat",
+            "link": "/pages/chat",
+            "icon": "HiChatAlt2",
+            "section": "Apps"
+        },
+        {
+            "id": "calendar",
+            "label": "Calendar",
+            "link": "/pages/calender",
+            "icon": "HiCalendar",
+            "section": "Apps"
+        },
+        {
+            "id": "email",
+            "label": "Email",
+            "icon": "HiMail",
+            "section": "Apps",
+            "children": [
+                {
+                    "id": "inbox",
+                    "label": "Inbox",
+                    "link": "/email/Inbox"
+                },
+                {
+                    "id": "email-details",
+                    "label": "Email Details",
+                    "link": "/email/Email_Details/:id"
+                }
+            ]
+        },
+        {
+            "id": "starter",
+            "label": "Starter",
+            "link": "/page/starter",
+            "icon": "HiPlay",
+            "section": "Pages"
+        },
+        {
+            "id": "pricing",
+            "label": "Pricing",
+            "link": "/page/pricing",
+            "icon": "HiCurrencyDollar",
+            "section": "Pages"
+        },
+        {
+            "id": "authentication",
+            "label": "Authentication",
+            "icon": "HiShieldCheck",
+            "section": "Pages",
+            "children": [
+                {
+                    "id": "login",
+                    "label": "Login",
+                    "link": "/auth/login"
+                },
+                {
+                    "id": "register",
+                    "label": "Register",
+                    "link": "/auth/register"
+                },
+                {
+                    "id": "forgot-password",
+                    "label": "Forgot Password",
+                    "link": "/auth/forgot-password"
+                },
+                {
+                    "id": "reset-password",
+                    "label": "Reset Password",
+                    "link": "/auth/reset-password"
+                },
+                {
+                    "id": "two-step-verification",
+                    "label": "Two Step Verification",
+                    "link": "/auth/two-step-verification"
+                }
+            ]
+        },
+        {
+            "id": "error",
+            "label": "Error",
+            "icon": "HiExclamation",
+            "section": "Pages",
+            "children": [
+                {
+                    "id": "error-404",
+                    "label": "Error 404",
+                    "link": "/error/404"
+                },
+                {
+                    "id": "error-500",
+                    "label": "Error 500",
+                    "link": "/error/500"
+                }
+            ]
+        },
+        {
+            "id": "UserInterfaceComponents",
+            "label": "User interface",
+            "icon": "BsGrid3X3Gap",
+            "section": "UI Components",
+            "children": [
+                {
+                    "id": "accordion",
+                    "label": "Accordion",
+                    "link": "/ui-components/accordion"
+                },
+                {
+                    "id": "alerts",
+                    "label": "Alerts",
+                    "link": "/ui-components/alerts"
+                },
+                {
+                    "id": "avatars",
+                    "label": "Avatars",
+                    "link": "/ui-components/avatars"
+                },
+                {
+                    "id": "badges",
+                    "label": "Badges",
+                    "link": "/ui-components/badges"
+                },
+                {
+                    "id": "buttons",
+                    "label": "Buttons",
+                    "link": "/ui-components/buttons"
+                },
+                {
+                    "id": "cards",
+                    "label": "Cards",
+                    "link": "/ui-components/cards"
+                },
+                {
+                    "id": "carousel",
+                    "label": "Carousel",
+                    "link": "/ui-components/carousel"
+                },
+                {
+                    "id": "dropdowns",
+                    "label": "Dropdowns",
+                    "link": "/ui-components/dropdowns"
+                },
+                {
+                    "id": "modals",
+                    "label": "Modals",
+                    "link": "/ui-components/modals"
+                },
+                {
+                    "id": "pagination",
+                    "label": "Pagination",
+                    "link": "/ui-components/pagination"
+                },
+                {
+                    "id": "popovers",
+                    "label": "Popovers",
+                    "link": "/ui-components/popovers"
+                },
+                {
+                    "id": "progress-bars",
+                    "label": "Progress Bars",
+                    "link": "/ui-components/progress-bars"
+                },
+                {
+                    "id": "spinners",
+                    "label": "Spinners",
+                    "link": "/ui-components/spinners"
+                },
+                {
+                    "id": "tabs",
+                    "label": "Tabs",
+                    "link": "/ui-components/tabs"
+                },
+                {
+                    "id": "inputs",
+                    "label": "Inputs",
+                    "link": "/ui-components/inputs"
+                }
+            ]
+        },
+        {
+            "id": "Forms",
+            "label": "Forms",
+            "icon": "MdDynamicForm",
+            "section": "UI Components",
+            "children": [
+                {
+                    "id": "form-layouts",
+                    "label": "Form Layouts",
+                    "link": "/forms/form-layouts"
+                },
+                {
+                    "id": "form-validation",
+                    "label": "Form Validation",
+                    "link": "/forms/form-validation"
+                },
+                {
+                    "id": "form-wizard",
+                    "label": "Form Wizard",
+                    "link": "/forms/form-wizard"
+                }
+            ]
+        },
+        {
+            "id": "Tables",
+            "label": "Tables",
+            "icon": "TbTable",
+            "section": "UI Components",
+            "children": [
+                {
+                    "id": "basic-tables",
+                    "label": "Basic Tables",
+                    "link": "/tables/basic-tables"
+                },
+                {
+                    "id": "data-tables",
+                    "label": "Data Tables",
+                    "link": "/tables/data-tables"
+                }
+            ]
+        },
+        {
+            "id": "Charts",
+            "label": "Charts",
+            "icon": "FaChartLine",
+            "section": "UI Components",
+            "children": [
+                {
+                    "id": "apex-charts",
+                    "label": "Apex Charts",
+                    "link": "/charts/apex-charts"
+                },
+                {
+                    "id": "recharts",
+                    "label": "Recharts",
+                    "link": "/charts/recharts"
+                }
+            ]
+        },
+        {
+            "id": "icons",
+            "label": "Icons",
+            "icon": "FaPalette",
+            "link": "/icons",
+            "section": "UI Components"
+        }
+    ]
+}
